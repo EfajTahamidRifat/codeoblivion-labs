@@ -7,6 +7,9 @@ Solve quests in your own repository and let GitHub test them for you. The CodeOb
 1. Press **Use this template**, then **Create a new repository**. Keep the name `codeoblivion-labs` and make it **public**.
 2. In the CodeOblivion app, open one of the quests below and copy your player code.
 3. Replace the text in `player.txt` with your code and commit it.
+4. Open the **Actions** tab of your new repository. If GitHub asks, press the button that turns workflows on. If you see no button, Actions is already on. You can also check **Settings → Actions → General**.
+
+The tests run in **your own** GitHub account. GitHub Actions is free for public repositories. If Actions is off, no tests run and the app can't check your work.
 
 ## Solve a quest
 
@@ -15,6 +18,17 @@ Solve quests in your own repository and let GitHub test them for you. The CodeOb
 3. Run `bash test.sh` in that folder to test on your own computer.
 4. Commit and push. The **Actions** tab runs the tests.
 5. When the tick is green, press **Check my work** in the app.
+
+## Safety
+
+- Your repository is public. Never add passwords, API keys, tokens, or private details about yourself or other people.
+- The tests only need to read your code. Do not add secrets, and do not change the workflow file.
+- CodeOblivion never asks for your GitHub password or a token.
+- Read code from the internet or from AI before you run it.
+
+## Using AI
+
+If you are still learning, we do not recommend letting AI write your code or finish a quest. Ask it for an example or an explanation, then write the code yourself, by hand. If you are experienced, it is your choice, but read, test and understand every line.
 
 ## Rules
 
