@@ -28,7 +28,12 @@ The tests run in **your own** GitHub account. GitHub Actions is free for public 
 
 ## Using AI
 
-If you are still learning, we do not recommend letting AI write your code or finish a quest. Ask it for an example or an explanation, then write the code yourself, by hand. If you are experienced, it is your choice, but read, test and understand every line.
+We do not recommend letting AI do your quests unless you are already an expert. If AI generates the full code:
+
+1. Read it until you understand every line.
+2. Write it again yourself, by hand. Do not copy and paste.
+3. Run it and fix your mistakes.
+4. Then push it and complete the quest.
 
 ## Rules
 
